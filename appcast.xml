@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>轻量视窗</title>
+    <link>https://github.com/qlmac/QuickLightWindowManager</link>
+    <description>轻量视窗 macOS 直装版升级清单</description>
+    <language>zh-CN</language>
+  </channel>
+</rss>
