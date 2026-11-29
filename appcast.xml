@@ -1,9 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>轻量视窗</title>
-    <link>https://github.com/qlmac/QuickLightWindowManager</link>
-    <description>轻量视窗 macOS 直装版升级清单</description>
-    <language>zh-CN</language>
+    <item>
+      <title>0.1.0</title>
+      <pubDate>Sun, 29 Nov 2026 20:15:58 +0800</pubDate>
+      <link>https://github.com/qlmac/QuickLightWindowManager</link>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightWindowManager/releases/download/v0.1.0-2/QuickLightWindowManager-0.1.0-2-Universal.md</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/qlmac/QuickLightWindowManager/releases/download/v0.1.0-2/QuickLightWindowManager-0.1.0-2-Universal.zip" type="application/octet-stream" length="5543397" sparkle:edSignature="D33I0fEGgthmfCu9OcoiACR4abNAO7JdUXThrGRef1AVG6RSSzkOTRoQT3V11ZEp5UXeCVOKJ/+QTnHF9ERlCw==" />
+    </item>
   </channel>
 </rss>
