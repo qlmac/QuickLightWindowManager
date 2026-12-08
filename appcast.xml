@@ -3,14 +3,14 @@
   <channel>
     <title>轻量视窗</title>
     <item>
-      <title>1.0.1</title>
-      <pubDate>Tue, 08 Dec 2026 08:18:54 +0800</pubDate>
+      <title>1.0.2</title>
+      <pubDate>Tue, 08 Dec 2026 10:45:17 +0800</pubDate>
       <link>https://github.com/qlmac/QuickLightWindowManager</link>
-      <sparkle:version>4</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightWindowManager/releases/download/v1.0.1-4/QuickLightWindowManager-1.0.1-4-Universal.md</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/qlmac/QuickLightWindowManager/releases/download/v1.0.1-4/QuickLightWindowManager-1.0.1-4-Universal.zip" type="application/octet-stream" length="10530009" sparkle:edSignature="Oopq428eaRtesQazULVM3v/1x7dAoWZCY1HJd9ZFROeguolFBTwGnYSW1fDljPW94e6UVeYU47njdvQmd/LGAw==" />
+      <sparkle:releaseNotesLink>https://github.com/qlmac/QuickLightWindowManager/releases/download/v1.0.2-5/QuickLightWindowManager-1.0.2-5-Universal.md</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/qlmac/QuickLightWindowManager/releases/download/v1.0.2-5/QuickLightWindowManager-1.0.2-5-Universal.zip" type="application/octet-stream" length="10719598" sparkle:edSignature="tX3s9tcsUzq+lVOsHfGvAGrYWE4lo+1csa+Dq8HJBAOrir/ZRsScrCLONzSdAoKgcBWUiDpKHDVl3mPsbLj5BQ==" />
     </item>
   </channel>
 </rss>
